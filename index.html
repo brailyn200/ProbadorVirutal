@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Explora prendas, combina estilos y prueba nuevos looks virtualmente."
+    />
+
+    <title>VESTA-BETA | Probador Virtual Inteligente</title>
+
+    <!-- Hoja de estilos principal -->
+    <link rel="stylesheet" href="CSS/styles.css" />
+
+    <!-- Iconos -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- JavaScript principal -->
+    <script src="JS/main.js" defer></script>
+
+    <!-- JavaScript para el catálogo de productos -->
+    <script src="JS/productos.js" defer></script>
+
+    <!-- JavaScript para el probador virtual -->
+    <script src="JS/probador.js" defer></script>
+
+    <!-- JavaScript para el carrito de compras -->
+    <script src="JS/carrito.js" defer></script>
+  </head>
+
+  <body>
+    <!-- ENCABEZADO Y NAVEGACIÓN -->
+    <header class="header">
+      <div class="header__container">
+        <a href="#" class="logo" data-target="inicio">
+          <span class="logo__icon">
+            <i data-lucide="shirt"></i>
+          </span>
+
+          <span class="logo__text">VESTA-BETA</span>
+        </a>
+
+        <nav class="navigation" aria-label="Navegación principal">
+          <button class="nav__link active" data-target="inicio">Inicio</button>
+
+          <button class="nav__link" data-target="catalogo">Catálogo</button>
+
+          <button class="nav__link" data-target="probador">
+            Probador virtual
+          </button>
+
+          <button class="nav__link" data-target="carrito">
+            <i data-lucide="shopping-bag"></i>
+            <span>Carrito</span>
+            <span class="cart-count" id="cartCount">0</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+      <!-- SECCIÓN: INICIO -->
+      <section id="inicio" class="page-section active">
+        <div class="hero">
+          <div class="hero__content">
+            <span class="hero__tag"> TU ESTILO, A TU MANERA </span>
+
+            <h1>Encuentra tu próximo look.</h1>
+
+            <p>
+              Explora prendas, combina estilos y descubre nuevas posibilidades
+              antes de elegir.
+            </p>
+
+            <button class="button button--primary" data-target="catalogo">
+              Explorar prendas
+              <i data-lucide="arrow-right"></i>
+            </button>
+          </div>
+
+          <div class="hero__image">
+            <!-- Aquí colocaremos una imagen principal -->
+            <div class="image-placeholder">
+              <i data-lucide="image"></i>
+              <span>Imagen de presentación</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="features">
+          <article class="feature-card">
+            <i data-lucide="shopping-bag"></i>
+            <h2>Explora</h2>
+            <p>Descubre prendas de diferentes estilos.</p>
+          </article>
+
+          <article class="feature-card">
+            <i data-lucide="scan-face"></i>
+            <h2>Prueba</h2>
+            <p>Visualiza prendas sobre tu fotografía.</p>
+          </article>
+
+          <article class="feature-card">
+            <i data-lucide="shopping-cart"></i>
+            <h2>Selecciona</h2>
+            <p>Organiza tus productos favoritos.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECCIÓN: CATÁLOGO -->
+      <section id="catalogo" class="page-section" hidden>
+        <div class="section-heading">
+          <span class="section-tag">DESCUBRE TU ESTILO</span>
+
+          <h1>Catálogo de prendas</h1>
+
+          <p>
+            Explora las opciones disponibles y selecciona las prendas que
+            quieras probar.
+          </p>
+        </div>
+
+        <div id="productGrid" class="product-grid">
+            <div class="product-box">
+                <img src="" alt="">
+                <p>Nombre producto</p>
+                <div class="product-styles">
+                    <p class="size" id="size"></p>
+                    <div class="colors">
+                        <span id="color" class="color"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN: PROBADOR VIRTUAL -->
+      <section id="probador" class="page-section" hidden>
+        <div class="section-heading">
+          <span class="section-tag">DESCUBRE CÓMO TE QUEDA</span>
+
+          <h1>Probador virtual</h1>
+
+          <p>Carga una fotografía y experimenta con diferentes prendas.</p>
+        </div>
+
+        <div id="fittingRoom">
+          <!--
+                    El integrante 4 desarrollará
+                    aquí la experiencia de prueba virtual.
+                -->
+
+          <div class="empty-state">
+            <i data-lucide="image-plus"></i>
+
+            <h2>Tu espacio de prueba</h2>
+
+            <p>
+              Aquí podrás cargar tu fotografía y visualizar diferentes prendas.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN: CARRITO -->
+      <section id="carrito" class="page-section" hidden>
+        <div class="section-heading">
+          <span class="section-tag">TUS SELECCIONES</span>
+
+          <h1>Mi carrito</h1>
+
+          <p>Revisa las prendas que has seleccionado.</p>
+        </div>
+
+        <div id="cartContainer">
+          <!--
+                    El integrante 5 desarrollará aquí
+                    el contenido del carrito.
+                -->
+
+          <div class="empty-state">
+            <i data-lucide="shopping-basket"></i>
+
+            <h2>Tu carrito está vacío</h2>
+
+            <p>Cuando selecciones una prenda, aparecerá aquí.</p>
+
+            <button class="button button--primary" data-target="catalogo">
+              Ir al catálogo
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+      <p>VESTA-BETA · Probador Virtual Inteligente</p>
+
+      <span> Una nueva forma de explorar la moda. </span>
+    </footer>
+  </body>
+</html>
