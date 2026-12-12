@@ -19,6 +19,11 @@
     --font-main: Arial, sans-serif;
 }
 
+@font-face {
+    font-family: "Plus";
+    src: url(/assets/demo/fonts/Plus_Jakarta_Sans/static/PlusJakartaSans-Regular.ttf);
+}
+
 
 /* 2. CONFIGURACIÓN GENERAL */
 
@@ -286,6 +291,99 @@ main {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 20px;
+}
+
+.product-grid .product-box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #718096;
+    padding: 1rem;
+    gap: 1rem;
+    border-radius: 10px;
+    border: 2px solid #283548b2;
+    box-shadow: 10px 10px 5px 5px rgba(0, 0, 0, 0.329);
+}
+
+.product-img{
+    width: 100%;
+    max-height: 200px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.product-text{
+    color: white;
+    font-size: 19px;
+    font-weight: 700;
+    font-family: "Plus";
+}
+
+.product-styles{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 50px;
+    flex-direction: row;
+}
+
+.product-styles .product-size{
+    background-color:#243A53;
+    padding: 5px 10px;
+    border-radius: 20px;
+    width: max-content;
+    border: 2px solid #283548;
+    color: white;
+}
+
+.product-styles .colors{
+    width: fit-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.product-styles .colors .color{
+    width: 20px;
+    height: 20px;
+    background-color: rgb(0, 0, 0);
+    border: 1px solid white;
+    border-radius: 50%;
+}
+
+.product-precio{
+    display: flex;
+    align-self: baseline;
+    color: #ffffff;
+    font-size: larger;
+    font-weight: 700;
+    background-color: #243A53;
+    border: 2px solid #283548;
+    padding: 5px 10px;
+    border-radius: 15px;
+
+}
+
+.product-button{
+    display: flex;
+    align-self: baseline;
+    padding: 10px;
+    border-radius: 10px;
+    width: 100%;
+    background-color: #283548;
+    color: white;
+    border: 2px solid #17263B;
+    font-weight: 700;
+}
+
+
+.product-styles .colors .color:last-child{
+    width: 20px;
+    height: 20px;
+    background-color: rgb(255, 0, 0);
+    border: 1px solid white;
+    border-radius: 50%;
 }
 
 .empty-message {
