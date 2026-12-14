@@ -65,11 +65,6 @@ body {
     flex-direction: column;
 }
 
-main {
-    width: 100%;
-    flex: 1;
-}
-
 button {
     font: inherit;
     cursor: pointer;
@@ -190,8 +185,9 @@ button {
 /* 5. CONTENIDO PRINCIPAL */
 
 main {
+    width: 100%;
     max-width: 1200px;
-    min-height: 75vh;
+    flex: 1;
     margin: auto;
     padding: 40px 6%;
 }
@@ -470,6 +466,7 @@ main {
     flex-direction: column;
     align-items: center;
     min-width: 0;
+    height: 100%;
     background-color: var(--color-white);
     padding: 16px;
     gap: 14px;
@@ -526,7 +523,7 @@ main {
     width: max-content;
     max-width: 100%;
     color: var(--color-dark);
-    font-size: 13px;
+    font-size: 14px;
     font-weight: bold;
 }
 
@@ -543,7 +540,7 @@ main {
     width: 22px;
     height: 22px;
     border: 2px solid var(--color-white);
-    outline: 1px solid var(--color-border-strong);
+    outline: 1px solid var(--color-muted);
     border-radius: 50%;
     transition: transform 0.15s ease, outline-color 0.15s ease;
 }
@@ -578,6 +575,7 @@ main {
     color: var(--color-dark);
     font-weight: bold;
     transition: background-color 0.2s ease, transform 0.1s ease;
+    margin-top: auto;
 }
 
 .product-button:hover {
@@ -602,14 +600,6 @@ main {
 
 .product-button:disabled:hover {
     background-color: var(--color-border);
-}
-
-.product-styles .colors .color:last-child{
-    width: 20px;
-    height: 20px;
-    background-color: rgb(255, 0, 0);
-    border: 1px solid white;
-    border-radius: 50%;
 }
 
 .empty-message {
@@ -698,8 +688,7 @@ main {
     .hero {
         padding: 25px 20px;
     }
-}
-@media (max-width: 480px) {
+
     .product-styles .colors .color {
         width: 30px;
         height: 30px;
