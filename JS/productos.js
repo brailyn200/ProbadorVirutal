@@ -102,6 +102,12 @@ productos.forEach((producto) => {
         });
     });
 
+    let boton = box.querySelector(".product-button")
+
+    boton.addEventListener("click", () => {
+        console.log(producto);
+    });
+
     // 6. Agregamos la tarjeta terminada al grid
     productGrid.appendChild(box);
 });
