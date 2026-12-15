@@ -5,9 +5,9 @@ const productos = [
         categoria: "T-shirts",
         precio: 100,
         talla: ["S", "M", "L"],
-        img: "assets/productos/camiseta-negra.avif",
+        img: "assets/productos/camiseta-negra.png",
         variantes: [
-            { color: "black", nombre: "Camiseta Negra", img: "assets/productos/camiseta-negra.avif" },
+            { color: "black", nombre: "Camiseta Negra", img: "assets/productos/camiseta-negra.png" },
             { color: "red", nombre: "Camiseta Roja", img: "assets/productos/camiseta-roja.png" }
         ]
     },
@@ -17,9 +17,9 @@ const productos = [
         categoria: "Faldas",
         precio: 250,
         talla: ["M", "L", "XL"],
-        img: "assets/productos/falda-azul.jpg",
+        img: "assets/productos/falda-azul.png",
         variantes: [
-            { color: "blue", nombre: "Falda Azul", img: "assets/productos/falda-azul.jpg" },
+            { color: "blue", nombre: "Falda Azul", img: "assets/productos/falda-azul.png" },
             { color: "beige", nombre: "Falda Beige", img: "assets/productos/falda-beige.png" }
         ]
     },
@@ -29,10 +29,10 @@ const productos = [
         categoria: "pantalones",
         precio: 375,
         talla: ["M", "L", "XL"],
-        img: "assets/productos/jeans-azules.jpg",
+        img: "assets/productos/jeans-azules.png",
         variantes: [
-            { color: "blue", nombre: "Jeans azules", img: "assets/productos/jeans-azules.jpg" },
-            { color: "black", nombre: "Jeans negros", img: "assets/productos/jeans-negros.jpg" }
+            { color: "blue", nombre: "Jeans azules", img: "assets/productos/jeans-azules.png" },
+            { color: "black", nombre: "Jeans negros", img: "assets/productos/jeans-negros.png" }
         ]
     },
     {
@@ -41,10 +41,10 @@ const productos = [
         categoria: "abrigos",
         precio: 555,
         talla: ["S", "M", "L"],
-        img: "assets/productos/hoddie-rosa.avif",
+        img: "assets/productos/hoddie-rosa.png",
         variantes: [
-            { color: "pink", nombre: "Hoddie rosa", img: "assets/productos/hoddie-rosa.avif" },
-            { color: "black", nombre: "Hoddie negro", img: "assets/productos/hoddie-negro.avif" }
+            { color: "pink", nombre: "Hoddie rosa", img: "assets/productos/hoddie-rosa.png" },
+            { color: "black", nombre: "Hoddie negro", img: "assets/productos/hoddie-negro.png" }
         ]
     },
     
